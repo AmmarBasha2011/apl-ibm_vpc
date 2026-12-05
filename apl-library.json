@@ -1,0 +1,20 @@
+{
+  "name": "ibm_vpc",
+  "package": "ibm-vpc",
+  "version": "1.0.0",
+  "title": "مكتبة ibm_vpc — مكتبة ibm_vpc للغة APL للغة APL",
+  "description": "مكتبة ibm_vpc للغة APL. كلمات عربية للغة APL تلف حزمة ibm_vpc.",
+  "entry": "ibm_vpc_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ibm-vpc"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ibm_vpc"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ibm_vpc"
+}
